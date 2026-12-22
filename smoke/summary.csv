@@ -1,0 +1,5 @@
+maze,method,paper_beta10,budget,steps,runs,mean,sample_sd,failed
+15,PS,150,10,10000,2,73.5,10.61,0
+15,Dyna-opt*,300,10,10000,2,231,1.41,0
+117,PS,1200,10,10000,2,1437,63.64,0
+117,Dyna-opt*,900,10,10000,2,3089.5,33.23,0
